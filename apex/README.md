@@ -6,4 +6,3 @@ This folder contains the Apex components developed for the HandsMen Threads Sale
 - Apex Triggers
 - Trigger Handler Classes
 - Batch Apex Classes
-- Apex Test Classes
