@@ -6,4 +6,4 @@ This folder contains the Salesforce Flows developed for the HandsMen Threads CRM
 ## Flows
 1. Order Confirmation Flow
 2. Stock Alert Flow
-3. Scheduled Loyalty Status Update Flow
+3. Loyalty Status Update Flow
