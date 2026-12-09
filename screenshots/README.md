@@ -10,5 +10,4 @@ This folder contains screenshots of the HandsMen Threads Salesforce CRM implemen
 - Validation Rules and Flows
 - Email Alerts
 - Apex Classes and Triggers
-- Apex Test Results and Code Coverage
 - Reports and Dashboards
